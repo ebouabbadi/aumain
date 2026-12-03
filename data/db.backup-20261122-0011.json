@@ -1,0 +1,2004 @@
+{
+  "accounts": [
+    {
+      "id": "17841475227662285",
+      "username": "velocentra.ma",
+      "name": "Velocentra",
+      "token": "EABDIxRvZBwh0BSxX5V6rAbeMBIq89NXrLiHCzZB1ZBF5zwRos2JjZCdi5xty8K56VL0xrBwzV3WfSEAwetLVxUiZBDd9mZBGKNEDsCl2H52PPXZCdyYhaDOmlXanvSHeINeE0dQQxAF4WGMnZAd5tYsqLt5jj4XGYXdgYq40ImuDV7RMyUa4X7S4QhcuG4wdrvyABYXMQPR2I7MpxDGuRZB89wZBGcZCI5UgJS4EMzpjJHdbsv545pON9AjMAZDZD",
+      "mode": "facebook",
+      "tokenRefreshedAt": "2026-11-15T15:18:00.799Z"
+    },
+    {
+      "id": "17841431035319063",
+      "username": "elmehdibouabbadi",
+      "name": "El Mehdi Bouabbadi | Tech & AI",
+      "token": "EABDIxRvZBwh0BSzDikgzhnEVujrCA9KDpB6vQV91ED2FfB3TSYSJX6wCMrRrXmcXute4d9dcqmkslyofhtJUFNlQhw2J3M0gBlrB6skXdl502m8bxmZAiphQ2IxQdRT8GiQ5aEBqZANucn79kmVXhm1hZAigSY79rFIyBuXndvjDgCcThfoG6HTV9HI30FuHXGo2MQNu9H1rxEbraqKZCG3mmV5FMW3wGV61HZBhJEmy28bIjXE8rEiAZDZD",
+      "mode": "facebook",
+      "tokenRefreshedAt": "2026-11-15T15:18:03.407Z"
+    }
+  ],
+  "rules": [
+    {
+      "id": "059b84c1",
+      "name": "PFE",
+      "enabled": true,
+      "mediaId": "18139350586637380",
+      "mediaThumb": "https://scontent-bru2-1.cdninstagram.com/v/t51.82787-15/902764538_18118400396034511_8840602564661133983_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=HkgWlTVti9oQ7kNvwHeDRmR&_nc_oc=AdrJAM9L8k4Q2-ACf7vZzWRgPPvW0aiD73RpeEzfqvjFockWm2oP_RIJY53-9RTe76k&_nc_zt=23&_nc_ht=scontent-bru2-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=0J7pAB0_mC3Cn3V9VhVQIQ&_nc_tpa=Q5bMBQL5zcX6OIkeONB6jBUlp83HEVcByv_ETAIDpytL8Es9WR6KOViPSD_1CNMACb-BuZIZNfat0qYPgA&_nc_ct=RQosPBUKFQwAAAA&oh=00_AQSaZFf1zlOmGBNYDx45qET0Ms5nmG8ZTEdV1ik5b2YEgw&oe=6AFEF97F",
+      "mediaCaption": "Vous cherchez encore une idée pour votre projet de PFE ?\n\nVous êtes étudiant en",
+      "keywords": [
+        "pfe",
+        "Pfe",
+        "PFE"
+      ],
+      "dmTrigger": true,
+      "publicReplies": [
+        "Sift lik f DM 📩",
+        "Checki l-messages dyalk 🔥",
+        "Tsifet lik! 👀"
+      ],
+      "openingMessage": "Salam {username} 👋 Chokran 3la l-comment! Click 3la l-button bach nsift lik l-link 👇",
+      "buttonText": "Sift lia l-link",
+      "requireFollow": true,
+      "notFollowingMessage": "Ba9i ma dayrch follow 😅 Dir follow l-compte, 3ad click 3la l-button lte7t bach iwslk l-link 👇",
+      "followedButtonText": "Drt follow ✅",
+      "linkMessage": "Hahowa l-link dyalk 🎉 Chokran 3la l-follow!",
+      "linkUrl": "https://drive.google.com/file/d/1-y9UCPmyakyYMrXEDPr9aEpT3ZCo8FZy/view?usp=sharing",
+      "linkButtonText": "7el l-link",
+      "createdAt": "2026-11-15T00:22:28.540Z",
+      "accountId": "17841431035319063"
+    },
+    {
+      "id": "18d9340c",
+      "name": "Github",
+      "accountId": "17841431035319063",
+      "enabled": true,
+      "mediaId": "17894156967453074",
+      "mediaThumb": "https://scontent-cdg4-2.cdninstagram.com/v/t51.82787-15/904586493_18118698380034511_6280692031236832888_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=3PMZp5saTjAQ7kNvwFDQ-g4&_nc_oc=AdoF2BM01bGpEXdjI76FGXuMUN9Jd1OPKz83FMe0dlR4g6EmnYwPHahhjuuMFMFIF70&_nc_zt=23&_nc_ht=scontent-cdg4-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=eIaopuogaNbkuA4L17XoTg&_nc_tpa=Q5bMBQI2M9VHKUVXc-qkM9e7msPUQy3Ckl2v4GWCS8uXPChb4Sb_sHdf4msDisdjBiP8W7EBnuw6ePyrVg&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQTgOBXlcg3j0toYpwpL0a5D9Be6J5xSN5eUCPd48_WqWw&oe=6B02299C",
+      "mediaCaption": "واش عندك GitHub ولكن البروفايل ديالك ما كيعكسش المستوى ديالك كمطور؟\n\nكاينين أخطا",
+      "keywords": [],
+      "dmTrigger": true,
+      "publicReplies": [
+        "Sift lik f DM 📩",
+        "Checki l-messages dyalk📩",
+        "Tsifet lik! 📩"
+      ],
+      "openingMessage": "Salam {username} 👋 Chokran 3la l-comment! Click 3la l-button bach nsift lik l-link 👇",
+      "buttonText": "Sift lia l-link",
+      "requireFollow": true,
+      "notFollowingMessage": "Ba9i ma dayrch follow 😅 Dir follow l-compte, 3ad click 3la l-button lte7t bach iwslk l-link 👇",
+      "followedButtonText": "Drt follow ✅",
+      "linkMessage": "Hahowa l-link dyalk 🎉 Chokran 3la l-follow!",
+      "linkUrl": "https://drive.google.com/file/d/1DL6B_6lK2CGsGQnBdGQ1-y8_ax2lEzgG/view?usp=sharing",
+      "linkButtonText": "7el l-link",
+      "createdAt": "2026-11-17T13:16:55.478Z"
+    },
+    {
+      "id": "655f337c",
+      "name": "velocentra-production",
+      "accountId": "17841475227662285",
+      "enabled": true,
+      "mediaId": "18020692040957711",
+      "mediaThumb": "https://scontent-cdg4-2.cdninstagram.com/v/t51.82787-15/904420357_17917707222507589_3816640629180308152_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzIifQ%3D%3D&_nc_ohc=hkW27OJ6K94Q7kNvwH4hFTO&_nc_oc=AdrUGCWIRRQgXcrG2eF6yyeNXJFeU_QOpo72NKKVNcm55bktVxGhoLxjPCMNAj0taO8&_nc_zt=23&_nc_ht=scontent-cdg4-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=wSRF4ZgU-ddlGbc3LFcmOw&_nc_tpa=Q5bMBQLEGMcet3pR2Wxe1wlPUEldlSPao3HKG--jEGEAkLAG7vcuk2OULYzQ51EzeLwMcr6mn_qNcUjiCg&_nc_ct=RQgsPBUKFQQAAAA&oh=00_AQRy6lfscCcOuJSr4QataGURbFijbQDgoZ2Z4R6eAyljqA&oe=6B027EA9",
+      "mediaCaption": "كاينين 10 إشارات خاص كل سائق يعرف معناها، حيث تجاهل بعضها يقدر يكلفك بزاف!\n\n🎥 و",
+      "keywords": [],
+      "dmTrigger": false,
+      "publicReplies": [
+        "Sift lik f DM 📩",
+        "Checki l-messages dyalk 📩",
+        "Tsifet lik! 📩"
+      ],
+      "openingMessage": "Salam {username} 👋 Chokran 3la l-comment! Click 3la l-button bach nsift lik l-link 👇",
+      "buttonText": "Sift lia l-link",
+      "requireFollow": true,
+      "notFollowingMessage": "Ba9i ma dayrch follow 😅 Dir follow l-compte, 3ad click 3la l-button lte7t bach iwslk l-link 👇",
+      "followedButtonText": "Drt follow ✅",
+      "linkMessage": "Hahowa l-link dyalk 🎉 Chokran 3la l-follow!",
+      "linkUrl": "https://www.youtube.com/watch?v=4AJAJYcBe7I",
+      "linkButtonText": "7el l-link",
+      "createdAt": "2026-11-17T18:16:37.355Z"
+    },
+    {
+      "id": "4fd4c051",
+      "name": "Project Planning Template",
+      "accountId": "17841431035319063",
+      "enabled": true,
+      "mediaId": "17872089810659767",
+      "mediaThumb": "https://scontent-cdg4-2.cdninstagram.com/v/t51.82787-15/915675495_18118779962034511_4852254568969511686_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=j571OcjpHfUQ7kNvwEJxOGO&_nc_oc=AdqQeOu3wB8POlQXlQXU6h9pXCUQVLBujaRCFbMe6l88nyq4Vgyl1fcqjLp0YlsWfH8&_nc_zt=23&_nc_ht=scontent-cdg4-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=PwBDBfBU3RG5AyDEYIp5BQ&_nc_tpa=Q5bMBQLHb3YEejWvFvsLouZoSAuZbzMkQrGlDuz13zeMtbwz2XdT_Gn9l7KKnNE5iODC3MfyBzDyYjCU_g&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQTKwcTWZ-JteEHeTa-sY9b-MC1FmPObgEGmd5S4xpw0eA&oe=6B03A0BD",
+      "mediaCaption": "قبل ما تبدا تكتب الكود، واش كتخطط للمشروع ديالك؟\n\nأي Application ناجحة خاصها تبد",
+      "keywords": [],
+      "dmTrigger": false,
+      "publicReplies": [
+        "Sift lik f DM 📩",
+        "Checki l-messages dyalk  📩",
+        "Tsifet lik! 📩"
+      ],
+      "openingMessage": "Salam {username} 👋 Chokran 3la l-comment! Click 3la l-button bach nsift lik l-link 👇",
+      "buttonText": "Sift lia l-link",
+      "requireFollow": true,
+      "notFollowingMessage": "Ba9i ma dayrch follow 😅 Dir follow l-compte, 3ad click 3la l-button lte7t bach iwslk l-link 👇",
+      "followedButtonText": "Drt follow ✅",
+      "linkMessage": "Hahowa l-link dyalk 🎉 Chokran 3la l-follow!",
+      "linkUrl": "https://drive.google.com/file/d/1bQD4Kb3U67bS4gS3LZR7HFIB1LSaUCPQ/view?usp=sharing",
+      "linkButtonText": "7el l-link",
+      "createdAt": "2026-11-18T15:34:19.131Z"
+    },
+    {
+      "id": "f2891ead",
+      "name": "freelance",
+      "accountId": "17841431035319063",
+      "enabled": true,
+      "mediaId": "18108704417343768",
+      "mediaThumb": "https://scontent-cdg4-3.cdninstagram.com/v/t51.82787-15/907241371_18118866056034511_503466990194745088_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=pNRC0B_30MEQ7kNvwGVCOEr&_nc_oc=AdqB_ItIRhYlDoJJ2sJpjQnBiKnb_6dfe4GJmAtmUs92OhuEjebm2dDW5zESpO5765s&_nc_zt=23&_nc_ht=scontent-cdg4-3.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=hQRyCsZ0HGm8Z9WjDijc4w&_nc_tpa=Q5bMBQLPctctYFf4Jbf0WEdeG_SCbrYZZkdK0C5EpkATmVg_w5X9oaRNfnrKrGiB6dW0QNHdi7ux9iztYQ&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQTK06IAd5YuY4rVD3QH_IAUuNf2bj603FxwjTOm3EBPzg&oe=6B0508C8",
+      "mediaCaption": "💻 كتعرف تبرمج ولكن مازال ما جبتش أول Client؟\n\nFreelancing ماشي غير Coding، خاصك",
+      "keywords": [
+        "freelance",
+        "Freelance",
+        "FREELANCE"
+      ],
+      "dmTrigger": true,
+      "publicReplies": [
+        "Sift lik f DM 📩",
+        "Checki l-messages dyalk 📩",
+        "Tsifet lik! 📩"
+      ],
+      "openingMessage": "Salam {username} 👋 Chokran 3la l-comment! Click 3la l-button bach nsift lik l-link 👇",
+      "buttonText": "Sift lia l-link",
+      "requireFollow": true,
+      "notFollowingMessage": "Ba9i ma dayrch follow 😅 Dir follow l-compte, 3ad click 3la l-button lte7t bach iwslk l-link 👇",
+      "followedButtonText": "Drt follow ✅",
+      "linkMessage": "Hahowa l-link dyalk 🎉 Chokran 3la l-follow!",
+      "linkUrl": "https://drive.google.com/file/d/1KUvMYcxpKNl_ga-DLojiSDgnKXFqshd7/view?usp=sharing",
+      "linkButtonText": "7el l-link",
+      "createdAt": "2026-11-19T17:56:20.252Z"
+    },
+    {
+      "id": "9249b6a1",
+      "name": "code",
+      "accountId": "17841431035319063",
+      "enabled": true,
+      "mediaId": "17957554341036481",
+      "mediaThumb": "https://scontent-cdg4-2.cdninstagram.com/v/t51.82787-15/920287538_18118945757034511_5199068398837961681_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=LtjdshULOtwQ7kNvwFjuuN9&_nc_oc=AdpnZgDxg3AQk2-KhxiBj62-w9q_NMztGLEh0LCNtHlP6MkYkUF7M2dzVFdBIldYVFU&_nc_zt=23&_nc_ht=scontent-cdg4-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=S9RT4Q4y2Rs7R0tbq7TjlA&_nc_tpa=Q5bMBQJPmUTElv8tZwEMO2Mn-q22bVf862bJeSr4jb9C_h5RYk7zGU4h9ud2EsNn9dRiRkclkFn_Yhpzyg&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQSkZJ8B_sNUPXFLfnhOmZnMnU_QsgGk5RVgecreC1vEtQ&oe=6B0667E5",
+      "mediaCaption": "💻 دخلتي لشي Project فيه بزاف ديال Code وما عرفتيش منين تبدا تفهمو؟\n\nماشي ضروري",
+      "keywords": [],
+      "dmTrigger": false,
+      "publicReplies": [
+        "Sift lik f DM 📩",
+        "Checki l-messages dyalk 🔥",
+        "Tsifet lik! 👀"
+      ],
+      "openingMessage": "Salam {username} 👋 Chokran 3la l-comment! Click 3la l-button bach nsift lik l-link 👇",
+      "buttonText": "Sift lia l-link",
+      "requireFollow": true,
+      "notFollowingMessage": "Ba9i ma dayrch follow 😅 Dir follow l-compte, 3ad click 3la l-button lte7t bach iwslk l-link 👇",
+      "followedButtonText": "Drt follow ✅",
+      "linkMessage": "Hahowa l-link dyalk 🎉 Chokran 3la l-follow!",
+      "linkUrl": "https://drive.google.com/file/d/1cUVTShkn-sdiArQt49mYXBdfFKiWyI6w/view?usp=sharing",
+      "linkButtonText": "7el l-link",
+      "createdAt": "2026-11-20T18:13:31.788Z"
+    },
+    {
+      "id": "4aa8dc4f",
+      "name": "stage",
+      "accountId": "17841431035319063",
+      "enabled": true,
+      "mediaId": "17928640260201890",
+      "mediaThumb": "https://scontent-cdg4-2.cdninstagram.com/v/t51.82787-15/918290132_18119035457034511_2290846892989380724_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=-4LA_lc1HWUQ7kNvwH0HVzI&_nc_oc=AdrOwUEMO2BSFO6FydQMUEgcrpR58oO_h2TccV5RxSRhHqhHzadNnq1LLJ6Cqq70aKQ&_nc_zt=23&_nc_ht=scontent-cdg4-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Nw4Y9Y5iEkbGZp3EQFS_eQ&_nc_tpa=Q5bMBQLuPyDNJNcEp34pX42_9McuadrkF8UBisIShd80cuwjIC6s9pviE_q6_Z-qhidjQ-6B3S-_nMsDMw&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQRCnwlJR3tx_XelVorYqhBXE0Nt13sgq1yrtzJeawzYWw&oe=6B07D0B8",
+      "mediaCaption": "🚀 باغي تلقى Stage فـ Informatique؟ ما تصيفطش CV ديالك عشوائياً!\n\nقبل ما تقدم لأ",
+      "keywords": [],
+      "dmTrigger": false,
+      "publicReplies": [
+        "Sift lik f DM 📩",
+        "Checki l-messages dyalk 🔥",
+        "Tsifet lik! 👀"
+      ],
+      "openingMessage": "Salam {username} 👋 Chokran 3la l-comment! Click 3la l-button bach nsift lik l-link 👇",
+      "buttonText": "Sift lia l-link",
+      "requireFollow": true,
+      "notFollowingMessage": "Ba9i ma dayrch follow 😅 Dir follow l-compte, 3ad click 3la l-button lte7t bach iwslk l-link 👇",
+      "followedButtonText": "Drt follow ✅",
+      "linkMessage": "Hahowa l-link dyalk 🎉 Chokran 3la l-follow!",
+      "linkUrl": "https://drive.google.com/file/d/1T5NgsSsMb04xv5qd3QUoJnU7IPQz44_X/view?usp=sharing",
+      "linkButtonText": "7el l-link",
+      "createdAt": "2026-11-21T21:01:14.812Z"
+    }
+  ],
+  "processedComments": [
+    "18134497015744011",
+    "18105548471037218",
+    "17970720432198500",
+    "18098713094141947",
+    "18113584952231522",
+    "17874179055647668",
+    "18132659036497905",
+    "18189742627371233",
+    "18140930986711056",
+    "17946731475361481",
+    "17954779641319430",
+    "18131418796863873",
+    "18144315370724001",
+    "18202466635386514",
+    "17985006384133029",
+    "18119933711090128",
+    "18143271679616150",
+    "18110280491209138",
+    "18075905294777256",
+    "18344774332285356",
+    "18082087553384215",
+    "18126615460926878",
+    "17933981373165075",
+    "18140552146642090",
+    "18176033569461469",
+    "17907689631355086",
+    "17977859628189283",
+    "18128950045967092",
+    "18497598409129400",
+    "18101810456435274",
+    "18126724051701785",
+    "18134363839828302",
+    "18354958834264707",
+    "18133050571865795",
+    "17993231796063884",
+    "18117295547142332",
+    "18202169770389027",
+    "17969630676217673",
+    "18135058814505328",
+    "18083628869438331",
+    "18132950731702351",
+    "17998343354843490",
+    "17943796248384478",
+    "18081467639729630",
+    "18121881596472558",
+    "17925616581466541",
+    "18059595995804396",
+    "17994938450852863",
+    "18035706347856521",
+    "17926073826449528",
+    "18142324168615634",
+    "18063588998578176",
+    "18201057259383214",
+    "17961150507014871",
+    "18643138687040360",
+    "18035190461888434",
+    "18128544766682230",
+    "18114591557038774",
+    "17926064103449019",
+    "17953039899057750",
+    "18100766714394559",
+    "18356691367269789",
+    "17925263928528115",
+    "18115970309605165",
+    "18120924458089732",
+    "18100293593450189",
+    "18126344576510867",
+    "18120431183002733",
+    "18112482863594833",
+    "18123614884971843",
+    "18110916533219322",
+    "18132064172504379",
+    "17868463764680343",
+    "17918598762536580",
+    "18116151292874870",
+    "18118097636604493",
+    "18020082311989118",
+    "18128475383514625",
+    "18116432051096771",
+    "18110687234628395",
+    "18117277007028087",
+    "17959028733270447",
+    "17894958990447712",
+    "18069794456794882",
+    "18500685577096820",
+    "18175442893492699",
+    "18106474829354185",
+    "17966164716214496",
+    "18223811926359884",
+    "18232476400333152",
+    "18039672956840041",
+    "18155975692542113",
+    "18125943718937598",
+    "18083679188446508",
+    "17918099514512885",
+    "18125012386941756",
+    "18196229935406998",
+    "18022887770943787",
+    "18130909084913692",
+    "18109443992363422",
+    "18026560817871435",
+    "17971187570970107",
+    "18079857656440356",
+    "18121756069979449",
+    "17921135679525326",
+    "18122943133984256",
+    "18109097588363476",
+    "17916999015558585",
+    "18154341568537704",
+    "18102089990428433",
+    "17912516445575382",
+    "18137027281709912",
+    "17993675802074180",
+    "18106235411374173",
+    "18083546558378341",
+    "17893754937685680",
+    "18107403689641786",
+    "17913525048309291",
+    "18107112662148755",
+    "17997048195112051",
+    "18117638390040535",
+    "18201577180387547",
+    "17955601257318092",
+    "18102547823662741",
+    "18075956207780634",
+    "18121837592003139",
+    "18076753613485835",
+    "17896269795685523",
+    "17967396153246734",
+    "18646274923023099",
+    "17915804088516285",
+    "18146744452580002",
+    "18122866789990361",
+    "17957893281312640",
+    "18005030310033438",
+    "17908723086657300",
+    "18122623007075446",
+    "18107164304016878",
+    "17949505359357680",
+    "17993626011071358",
+    "18001213149029156",
+    "18108510473526543",
+    "18122313985766788",
+    "18361888744219440",
+    "18451171024177426",
+    "18481454443187453",
+    "17978105171942669",
+    "18149224414680661",
+    "17885954964529320",
+    "18141403954648150",
+    "18131703802874609",
+    "18360099862168331",
+    "18125996774317100",
+    "18036197147856113",
+    "17920011744465293",
+    "17920459122464823",
+    "18101503484457113",
+    "18135518356775322",
+    "18442037413183569",
+    "18148611442602318",
+    "18177170857458331",
+    "18086068595342998",
+    "18123212189058095",
+    "18235162270323461",
+    "18105090080436766",
+    "18155795908530538",
+    "18149031664584148",
+    "18015042089995818",
+    "18118370753023646",
+    "18183872905444087",
+    "18160698505523245",
+    "17972304764966256",
+    "18650318596019756",
+    "18000263745044097",
+    "18183406354433959",
+    "18113987438523518",
+    "18099432980472633",
+    "17945211450384447",
+    "18125682980471471",
+    "17966656950247553",
+    "17919351822520540",
+    "18137327992663166",
+    "18100651541548242",
+    "18110813708305326",
+    "18109627649345098",
+    "18122044873983185",
+    "18150783484577017",
+    "18401491123161698",
+    "18611033542065773",
+    "18037525379907097",
+    "18110384332959290",
+    "17978231033963420",
+    "18131151577919390",
+    "18122095337037319",
+    "18129971194922024",
+    "18131852729311070",
+    "18026684714867680",
+    "18150257662585840",
+    "18115865908889628",
+    "18105239702357790",
+    "17979913560140051",
+    "17976263160145996",
+    "18003868260040374",
+    "17928087777430983",
+    "17996631879073581",
+    "17998888695102504",
+    "17959295574269964",
+    "17928484284204476",
+    "18103036322668549",
+    "17894846601684973",
+    "18130106983866375",
+    "18510880417101789",
+    "18364757128168947",
+    "18648565138018582",
+    "18435411787148528",
+    "18230801008326517",
+    "18004544670030178",
+    "18109879712196495",
+    "18110405222267466",
+    "18119096105065917",
+    "18135058225759007",
+    "18007194645007182",
+    "18064962092796198",
+    "18082797689438371",
+    "17943067584402433",
+    "17917802778550548",
+    "18093981677303056",
+    "18147481648508956",
+    "17919732435497903",
+    "18111219872248122",
+    "18181619230453026",
+    "17916271428563316",
+    "18130193111313687",
+    "17895114678654099",
+    "18007533840009626",
+    "18134448646824131",
+    "18110455715249566",
+    "17940588597406270",
+    "17955998430318450",
+    "17973081327188586",
+    "18111476744461686",
+    "18030182234924025",
+    "17928811764202893",
+    "18132402766859282",
+    "18363539128169689",
+    "18067805717545574",
+    "18117525224583104",
+    "18129151672887075",
+    "18360376675174463",
+    "18131815990878527",
+    "18456304360126800",
+    "18173874568461612",
+    "17920998744470364",
+    "18651847579025640",
+    "18143193535724488",
+    "18145805422610421",
+    "17983480575135748",
+    "18054617291816697",
+    "17880359121573981",
+    "18098816909555953",
+    "18242355865316807",
+    "17891207691687546",
+    "18104427743451862",
+    "18160765267513536",
+    "18120498268797104",
+    "18209590024370207",
+    "18437377720146448",
+    "18127556008890934",
+    "18133545121793514",
+    "17985597468135110",
+    "18099409283447173",
+    "17901701052397953",
+    "18130349098904359",
+    "18183751588439643",
+    "17955091635341995",
+    "18144135970617327",
+    "18121821127976230",
+    "18122631416094753",
+    "18110340164283698",
+    "18643483597050992",
+    "17918986161539697",
+    "18106626902027465",
+    "18480925405117312",
+    "18121204505048118",
+    "17901826791397358",
+    "17973576218962351",
+    "17998324878105427",
+    "18154862686555686"
+  ],
+  "stats": {
+    "comments": 239,
+    "dmsOpened": 239,
+    "notFollowing": 44,
+    "linksSent": 95
+  },
+  "log": [
+    {
+      "at": "2026-11-22T00:11:10.252Z",
+      "type": "error",
+      "text": "[@elmehdibouabbadi] Private reply to @favhiba1 failed: (#4) Application request limit reached"
+    },
+    {
+      "at": "2026-11-22T00:11:09.691Z",
+      "type": "warn",
+      "text": "@elmehdibouabbadi: button template refused ((#4) Application request limit reached) — sending fallback"
+    },
+    {
+      "at": "2026-11-22T00:11:08.904Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @favhiba1 commenta \"Freelance\" → freelance"
+    },
+    {
+      "at": "2026-11-22T00:09:47.903Z",
+      "type": "error",
+      "text": "(#4) Application request limit reached"
+    },
+    {
+      "at": "2026-11-22T00:09:47.286Z",
+      "type": "warn",
+      "text": "@elmehdibouabbadi: button template refused ((#4) Application request limit reached) — sending fallback"
+    },
+    {
+      "at": "2026-11-22T00:09:46.537Z",
+      "type": "error",
+      "text": "[@elmehdibouabbadi] Ma qdrtch nchof follow status ((#4) Application request limit reached) — sifet l-link"
+    },
+    {
+      "at": "2026-11-22T00:09:35.784Z",
+      "type": "error",
+      "text": "(#4) Application request limit reached"
+    },
+    {
+      "at": "2026-11-22T00:09:34.745Z",
+      "type": "warn",
+      "text": "@elmehdibouabbadi: button template refused ((#4) Application request limit reached) — sending fallback"
+    },
+    {
+      "at": "2026-11-22T00:09:34.167Z",
+      "type": "error",
+      "text": "[@elmehdibouabbadi] Ma qdrtch nchof follow status ((#4) Application request limit reached) — sifet l-link"
+    },
+    {
+      "at": "2026-11-22T00:09:30.117Z",
+      "type": "link",
+      "text": "[@elmehdibouabbadi] Link tsifet l @bouabbadi_abdessamad ✅"
+    },
+    {
+      "at": "2026-11-22T00:09:28.093Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @amazi.ngsite"
+    },
+    {
+      "at": "2026-11-22T00:09:27.259Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @favhiba1"
+    },
+    {
+      "at": "2026-11-22T00:09:26.256Z",
+      "type": "link",
+      "text": "[@elmehdibouabbadi] Link tsifet l @bouabbadi_abdessamad ✅"
+    },
+    {
+      "at": "2026-11-22T00:09:23.185Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @favhiba1 commenta \"Stage\" → stage"
+    },
+    {
+      "at": "2026-11-22T00:09:22.477Z",
+      "type": "link",
+      "text": "[@elmehdibouabbadi] Link tsifet l @bouabbadi_abdessamad ✅"
+    },
+    {
+      "at": "2026-11-22T00:09:22.194Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @amazi.ngsite commenta \"Stage\" → stage"
+    },
+    {
+      "at": "2026-11-22T00:09:17.846Z",
+      "type": "link",
+      "text": "[@elmehdibouabbadi] Link tsifet l @bouabbadi_abdessamad ✅"
+    },
+    {
+      "at": "2026-11-22T00:09:13.123Z",
+      "type": "link",
+      "text": "[@elmehdibouabbadi] Link tsifet l @bouabbadi_abdessamad ✅"
+    },
+    {
+      "at": "2026-11-22T00:08:56.731Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @bouabbadi_abdessamad"
+    },
+    {
+      "at": "2026-11-22T00:08:52.945Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @bouabbadi_abdessamad commenta \"Stage ❤️\" → stage"
+    },
+    {
+      "at": "2026-11-22T00:08:15.632Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @oussama_ethan"
+    },
+    {
+      "at": "2026-11-22T00:08:01.305Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @oussama_ethan commenta \"Stage\" → stage"
+    },
+    {
+      "at": "2026-11-22T00:05:19.902Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @fatimazahrae_el_houmani"
+    },
+    {
+      "at": "2026-11-22T00:05:14.335Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @fatimazahrae_el_houmani commenta \"Stage\" → stage"
+    },
+    {
+      "at": "2026-11-22T00:01:06.664Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @s_a_r_a_e_l_g"
+    },
+    {
+      "at": "2026-11-22T00:01:01.848Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @s_a_r_a_e_l_g commenta \"Stage\" → stage"
+    },
+    {
+      "at": "2026-11-21T23:59:23.956Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @elysia_bit"
+    },
+    {
+      "at": "2026-11-21T23:59:18.109Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @elysia_bit commenta \"Stage\" → stage"
+    },
+    {
+      "at": "2026-11-21T23:51:40.026Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @aisha_ymn"
+    },
+    {
+      "at": "2026-11-21T23:51:35.647Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @aisha_ymn commenta \"Stage\" → stage"
+    },
+    {
+      "at": "2026-11-21T23:50:31.543Z",
+      "type": "link",
+      "text": "[@elmehdibouabbadi] Link tsifet l @walidsalh99 ✅"
+    },
+    {
+      "at": "2026-11-21T23:50:16.004Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @walidsalh99"
+    },
+    {
+      "at": "2026-11-21T23:50:10.302Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @walidsalh99 commenta \"Stage\" → stage"
+    },
+    {
+      "at": "2026-11-21T23:48:58.560Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @justine__2006"
+    },
+    {
+      "at": "2026-11-21T23:48:55.111Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @justine__2006 commenta \"Stage\" → stage"
+    },
+    {
+      "at": "2026-11-21T23:47:55.470Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @soufiane_laagoubi"
+    },
+    {
+      "at": "2026-11-21T23:47:50.013Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @soufiane_laagoubi commenta \"Stage\" → stage"
+    },
+    {
+      "at": "2026-11-21T23:46:53.595Z",
+      "type": "link",
+      "text": "[@elmehdibouabbadi] Link tsifet l @dodoslamii ✅"
+    },
+    {
+      "at": "2026-11-21T23:46:28.374Z",
+      "type": "gate",
+      "text": "[@elmehdibouabbadi] @dodoslamii ba9i ma dayrch follow"
+    },
+    {
+      "at": "2026-11-21T23:46:10.818Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @dodoslamii"
+    },
+    {
+      "at": "2026-11-21T23:46:08.111Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @dodoslamii commenta \"Stage\" → stage"
+    },
+    {
+      "at": "2026-11-21T23:36:00.302Z",
+      "type": "link",
+      "text": "[@elmehdibouabbadi] Link tsifet l @sarita34914 ✅"
+    },
+    {
+      "at": "2026-11-21T23:34:21.093Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @sarita34914"
+    },
+    {
+      "at": "2026-11-21T23:34:15.992Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @sarita34914 commenta \"Stage\" → stage"
+    },
+    {
+      "at": "2026-11-21T23:25:21.025Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @badr_2863"
+    },
+    {
+      "at": "2026-11-21T23:25:15.580Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @badr_2863 commenta \"Stage\" → stage"
+    },
+    {
+      "at": "2026-11-21T23:25:07.384Z",
+      "type": "link",
+      "text": "[@elmehdibouabbadi] Link tsifet l @elgamirifatimazahra ✅"
+    },
+    {
+      "at": "2026-11-21T23:24:29.970Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @elgamirifatimazahra"
+    },
+    {
+      "at": "2026-11-21T23:24:25.807Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @elgamirifatimazahra commenta \"Stage\" → stage"
+    },
+    {
+      "at": "2026-11-21T23:24:16.324Z",
+      "type": "link",
+      "text": "[@elmehdibouabbadi] Link tsifet l @faty__19_ ✅"
+    },
+    {
+      "at": "2026-11-21T23:23:47.714Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @faty__19_"
+    },
+    {
+      "at": "2026-11-21T23:23:42.849Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @faty__19_ commenta \"Stage\" → stage"
+    },
+    {
+      "at": "2026-11-21T23:14:13.321Z",
+      "type": "link",
+      "text": "[@elmehdibouabbadi] Link tsifet l @safae_z_r_g ✅"
+    },
+    {
+      "at": "2026-11-21T23:13:34.246Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @safae_z_r_g"
+    },
+    {
+      "at": "2026-11-21T23:13:29.982Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @safae_z_r_g commenta \"Stage\" → stage"
+    },
+    {
+      "at": "2026-11-21T23:02:41.277Z",
+      "type": "link",
+      "text": "[@elmehdibouabbadi] Link tsifet l @assiiee.444 ✅"
+    },
+    {
+      "at": "2026-11-21T23:02:23.880Z",
+      "type": "gate",
+      "text": "[@elmehdibouabbadi] @assiiee.444 ba9i ma dayrch follow"
+    },
+    {
+      "at": "2026-11-21T22:57:29.883Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @elmeslouhiyassine"
+    },
+    {
+      "at": "2026-11-21T22:57:25.495Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @elmeslouhiyassine commenta \"Stage\" → stage"
+    },
+    {
+      "at": "2026-11-21T22:49:54.418Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @kasbi_abde_laaziz"
+    },
+    {
+      "at": "2026-11-21T22:49:50.242Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @kasbi_abde_laaziz commenta \"Stage\" → stage"
+    },
+    {
+      "at": "2026-11-21T22:43:28.703Z",
+      "type": "link",
+      "text": "[@elmehdibouabbadi] Link tsifet l @yasminabrrh ✅"
+    },
+    {
+      "at": "2026-11-21T22:43:18.820Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @yasminabrrh"
+    },
+    {
+      "at": "2026-11-21T22:43:16.193Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @yasminabrrh commenta \"Stage\" → stage"
+    },
+    {
+      "at": "2026-11-21T22:20:29.899Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @emen.elle"
+    },
+    {
+      "at": "2026-11-21T22:20:24.945Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @emen.elle commenta \"PFE\" → PFE"
+    },
+    {
+      "at": "2026-11-21T22:17:30.940Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @_m4rwnx"
+    },
+    {
+      "at": "2026-11-21T22:17:27.936Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @_m4rwnx commenta \"Stage\" → stage"
+    },
+    {
+      "at": "2026-11-21T22:07:42.011Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @khadijakhadija3698"
+    },
+    {
+      "at": "2026-11-21T22:07:38.598Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @khadijakhadija3698 commenta \"Stage\" → stage"
+    },
+    {
+      "at": "2026-11-21T21:55:01.950Z",
+      "type": "error",
+      "text": "[@elmehdibouabbadi] Private reply to @yousssef__ouakrim failed: (#100) The requested user cannot be found."
+    },
+    {
+      "at": "2026-11-21T21:55:01.259Z",
+      "type": "warn",
+      "text": "@elmehdibouabbadi: button template refused ((#100) The requested user cannot be found.) — sending fallback"
+    },
+    {
+      "at": "2026-11-21T21:55:01.048Z",
+      "type": "error",
+      "text": "[@elmehdibouabbadi] Public reply failed: Unsupported post request. Object with ID '18160765267513536' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
+    },
+    {
+      "at": "2026-11-21T21:55:00.851Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @yousssef__ouakrim commenta \"👏\" → stage"
+    },
+    {
+      "at": "2026-11-21T21:51:00.700Z",
+      "type": "link",
+      "text": "[@elmehdibouabbadi] Link tsifet l @fatima_zahra18178 ✅"
+    },
+    {
+      "at": "2026-11-21T21:50:36.698Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @fatima_zahra18178"
+    },
+    {
+      "at": "2026-11-21T21:50:32.852Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @fatima_zahra18178 commenta \"Freelance\" → freelance"
+    },
+    {
+      "at": "2026-11-21T21:35:56.516Z",
+      "type": "link",
+      "text": "[@elmehdibouabbadi] Link tsifet l @ilyass_sr_07 ✅"
+    },
+    {
+      "at": "2026-11-21T21:34:48.910Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @ilyass_sr_07"
+    },
+    {
+      "at": "2026-11-21T21:34:45.780Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @ilyass_sr_07 commenta \"🙌\" → stage"
+    },
+    {
+      "at": "2026-11-21T20:57:43.470Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @assiiee.444"
+    },
+    {
+      "at": "2026-11-21T20:57:36.931Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @assiiee.444 commenta \"PFE\" → PFE"
+    },
+    {
+      "at": "2026-11-21T20:13:27.801Z",
+      "type": "link",
+      "text": "[@elmehdibouabbadi] Link tsifet l @ans.___.off ✅"
+    },
+    {
+      "at": "2026-11-21T20:13:24.042Z",
+      "type": "link",
+      "text": "[@elmehdibouabbadi] Link tsifet l @ans.___.off ✅"
+    },
+    {
+      "at": "2026-11-21T20:04:22.753Z",
+      "type": "gate",
+      "text": "[@elmehdibouabbadi] @ans.___.off ba9i ma dayrch follow"
+    },
+    {
+      "at": "2026-11-21T20:00:48.585Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @ans.___.off"
+    },
+    {
+      "at": "2026-11-21T20:00:41.656Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @ans.___.off commenta \"freelance\" → freelance"
+    },
+    {
+      "at": "2026-11-21T19:56:33.655Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @mohamed_el_barnoussi1"
+    },
+    {
+      "at": "2026-11-21T19:56:29.620Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @mohamed_el_barnoussi1 commenta \"Freelance\" → freelance"
+    },
+    {
+      "at": "2026-11-21T16:51:47.282Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @lioo_noroo"
+    },
+    {
+      "at": "2026-11-21T16:51:43.098Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @lioo_noroo commenta \"Freelance\" → freelance"
+    },
+    {
+      "at": "2026-11-21T13:47:20.969Z",
+      "type": "link",
+      "text": "[@elmehdibouabbadi] Link tsifet l @moredaedd ✅"
+    },
+    {
+      "at": "2026-11-21T13:43:35.545Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @moredaedd"
+    },
+    {
+      "at": "2026-11-21T13:43:31.636Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @moredaedd commenta \"Code\" → code"
+    },
+    {
+      "at": "2026-11-21T13:16:21.118Z",
+      "type": "gate",
+      "text": "[@elmehdibouabbadi] @imad_elidrissi_23 ba9i ma dayrch follow"
+    },
+    {
+      "at": "2026-11-21T13:15:10.862Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @imad_elidrissi_23"
+    },
+    {
+      "at": "2026-11-21T13:15:07.522Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @imad_elidrissi_23 commenta \"Pfe\" → PFE"
+    },
+    {
+      "at": "2026-11-21T02:43:52.451Z",
+      "type": "link",
+      "text": "[@elmehdibouabbadi] Link tsifet l @bentaib.muh ✅"
+    },
+    {
+      "at": "2026-11-21T02:43:49.424Z",
+      "type": "link",
+      "text": "[@elmehdibouabbadi] Link tsifet l @bentaib.muh ✅"
+    },
+    {
+      "at": "2026-11-20T23:41:07.203Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @mossaabdarras"
+    },
+    {
+      "at": "2026-11-20T23:41:05.054Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @mossaabdarras commenta \"Code\" → code"
+    },
+    {
+      "at": "2026-11-20T23:40:58.246Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @mossaabdarras"
+    },
+    {
+      "at": "2026-11-20T23:40:51.888Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @mossaabdarras commenta \"‏كود\" → code"
+    },
+    {
+      "at": "2026-11-20T23:35:50.433Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @arbay_anas"
+    },
+    {
+      "at": "2026-11-20T23:35:45.054Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @arbay_anas commenta \"Code\" → code"
+    },
+    {
+      "at": "2026-11-20T22:13:45.212Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @so.study.2026"
+    },
+    {
+      "at": "2026-11-20T22:13:38.031Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @so.study.2026 commenta \"Pfe\" → PFE"
+    },
+    {
+      "at": "2026-11-20T20:24:20.566Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @saadarradouani"
+    },
+    {
+      "at": "2026-11-20T20:24:15.757Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @saadarradouani commenta \"code\" → code"
+    },
+    {
+      "at": "2026-11-20T20:09:59.813Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @e___safae"
+    },
+    {
+      "at": "2026-11-20T20:09:54.402Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @e___safae commenta \"PFE\" → PFE"
+    },
+    {
+      "at": "2026-11-20T19:56:20.793Z",
+      "type": "link",
+      "text": "[@elmehdibouabbadi] Link tsifet l @rahmanimedsaid ✅"
+    },
+    {
+      "at": "2026-11-20T19:55:59.260Z",
+      "type": "gate",
+      "text": "[@elmehdibouabbadi] @rahmanimedsaid ba9i ma dayrch follow"
+    },
+    {
+      "at": "2026-11-20T19:55:43.008Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @rahmanimedsaid"
+    },
+    {
+      "at": "2026-11-20T19:55:36.639Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @rahmanimedsaid commenta \"Code\" → code"
+    },
+    {
+      "at": "2026-11-20T19:31:41.892Z",
+      "type": "link",
+      "text": "[@elmehdibouabbadi] Link tsifet l @hida.yaa__1 ✅"
+    },
+    {
+      "at": "2026-11-20T19:31:29.031Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @hida.yaa__1"
+    },
+    {
+      "at": "2026-11-20T19:31:24.430Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @hida.yaa__1 commenta \"Pfe 🙌\" → PFE"
+    },
+    {
+      "at": "2026-11-20T18:02:58.371Z",
+      "type": "link",
+      "text": "[@elmehdibouabbadi] Link tsifet l @yousraqt ✅"
+    },
+    {
+      "at": "2026-11-20T18:02:54.689Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @ysmine_ben_ali"
+    },
+    {
+      "at": "2026-11-20T18:02:50.891Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @ysmine_ben_ali commenta \"PFE🔥\" → PFE"
+    },
+    {
+      "at": "2026-11-20T18:02:40.242Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @yousraqt"
+    },
+    {
+      "at": "2026-11-20T18:02:35.396Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @yousraqt commenta \"PFE\" → PFE"
+    },
+    {
+      "at": "2026-11-20T17:18:42.395Z",
+      "type": "link",
+      "text": "[@elmehdibouabbadi] Link tsifet l @ad__07__am ✅"
+    },
+    {
+      "at": "2026-11-20T17:18:30.213Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @ad__07__am"
+    },
+    {
+      "at": "2026-11-20T17:18:26.271Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @ad__07__am commenta \"Freelance\" → freelance"
+    },
+    {
+      "at": "2026-11-20T16:31:55.382Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @fatima.____.ezahrae"
+    },
+    {
+      "at": "2026-11-20T16:31:51.835Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @fatima.____.ezahrae commenta \"Freelance\" → freelance"
+    },
+    {
+      "at": "2026-11-20T16:06:32.288Z",
+      "type": "link",
+      "text": "[@elmehdibouabbadi] Link tsifet l @ahmed____zaroual ✅"
+    },
+    {
+      "at": "2026-11-20T14:44:21.184Z",
+      "type": "link",
+      "text": "[@elmehdibouabbadi] Link tsifet l @manulaa.aa ✅"
+    },
+    {
+      "at": "2026-11-20T14:44:05.058Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @manulaa.aa"
+    },
+    {
+      "at": "2026-11-20T14:44:02.184Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @manulaa.aa commenta \"Freelance\" → freelance"
+    },
+    {
+      "at": "2026-11-20T14:00:07.893Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @manulaa.aa"
+    },
+    {
+      "at": "2026-11-20T14:00:01.686Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @manulaa.aa commenta \"Freelance\" → freelance"
+    },
+    {
+      "at": "2026-11-20T09:25:41.537Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @_m4rwnx"
+    },
+    {
+      "at": "2026-11-20T09:25:37.975Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @_m4rwnx commenta \"Freelance\" → freelance"
+    },
+    {
+      "at": "2026-11-20T07:08:34.738Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @ahmed____zaroual"
+    },
+    {
+      "at": "2026-11-20T07:08:29.104Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @ahmed____zaroual commenta \"Freelance\" → freelance"
+    },
+    {
+      "at": "2026-11-20T04:18:09.252Z",
+      "type": "link",
+      "text": "[@elmehdibouabbadi] Link tsifet l @abiad_amine ✅"
+    },
+    {
+      "at": "2026-11-20T04:17:52.083Z",
+      "type": "gate",
+      "text": "[@elmehdibouabbadi] @abiad_amine ba9i ma dayrch follow"
+    },
+    {
+      "at": "2026-11-20T03:46:00.371Z",
+      "type": "gate",
+      "text": "[@elmehdibouabbadi] @ayazhr_33 ba9i ma dayrch follow"
+    },
+    {
+      "at": "2026-11-20T03:45:18.950Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @ayazhr_33"
+    },
+    {
+      "at": "2026-11-20T03:45:10.561Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @ayazhr_33 commenta \"Pfe\" → PFE"
+    },
+    {
+      "at": "2026-11-20T01:01:17.457Z",
+      "type": "link",
+      "text": "[@elmehdibouabbadi] Link tsifet l @othmantr1 ✅"
+    },
+    {
+      "at": "2026-11-20T01:01:02.066Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @othmantr1"
+    },
+    {
+      "at": "2026-11-20T01:00:57.400Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @othmantr1 commenta \"Freelance\" → freelance"
+    },
+    {
+      "at": "2026-11-20T00:14:02.566Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @bentaib.muh"
+    },
+    {
+      "at": "2026-11-20T00:14:00.703Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @bentaib.muh commenta \"freelance\" → freelance"
+    },
+    {
+      "at": "2026-11-20T00:12:32.374Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @bentaib.muh"
+    },
+    {
+      "at": "2026-11-20T00:12:28.159Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @bentaib.muh commenta \"freelance\" → freelance"
+    },
+    {
+      "at": "2026-11-19T23:55:48.213Z",
+      "type": "error",
+      "text": "[@elmehdibouabbadi] Private reply to @yousssef__ouakrim failed: (#100) The requested user cannot be found."
+    },
+    {
+      "at": "2026-11-19T23:55:47.525Z",
+      "type": "warn",
+      "text": "@elmehdibouabbadi: button template refused ((#100) The requested user cannot be found.) — sending fallback"
+    },
+    {
+      "at": "2026-11-19T23:55:47.043Z",
+      "type": "error",
+      "text": "[@elmehdibouabbadi] Public reply failed: Unsupported post request. Object with ID '18093981677303056' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
+    },
+    {
+      "at": "2026-11-19T23:55:46.840Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @yousssef__ouakrim commenta \"freelance\" → freelance"
+    },
+    {
+      "at": "2026-11-19T23:24:58.053Z",
+      "type": "gate",
+      "text": "[@elmehdibouabbadi] @chakir_monsef ba9i ma dayrch follow (re-check)"
+    },
+    {
+      "at": "2026-11-19T23:24:33.683Z",
+      "type": "gate",
+      "text": "[@elmehdibouabbadi] @chakir_monsef ba9i ma dayrch follow"
+    },
+    {
+      "at": "2026-11-19T23:22:35.719Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @jibor_oussama"
+    },
+    {
+      "at": "2026-11-19T23:22:31.111Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @jibor_oussama commenta \"Freelance\" → freelance"
+    },
+    {
+      "at": "2026-11-19T22:48:21.175Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @fahd_labiad"
+    },
+    {
+      "at": "2026-11-19T22:48:17.714Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @fahd_labiad commenta \"Freelance\" → freelance"
+    },
+    {
+      "at": "2026-11-19T22:41:32.455Z",
+      "type": "link",
+      "text": "[@elmehdibouabbadi] Link tsifet l @mohamedelkouche ✅"
+    },
+    {
+      "at": "2026-11-19T22:41:25.176Z",
+      "type": "link",
+      "text": "[@elmehdibouabbadi] Link tsifet l @mohamedelkouche ✅"
+    },
+    {
+      "at": "2026-11-19T22:39:02.444Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @mohamedelkouche"
+    },
+    {
+      "at": "2026-11-19T22:38:59.649Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @mohamedelkouche commenta \"Project\" → Project Planning Template"
+    },
+    {
+      "at": "2026-11-19T22:37:35.129Z",
+      "type": "link",
+      "text": "[@elmehdibouabbadi] Link tsifet l @_kassimiachraf ✅"
+    },
+    {
+      "at": "2026-11-19T22:36:05.294Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @_kassimiachraf"
+    },
+    {
+      "at": "2026-11-19T22:36:00.549Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @_kassimiachraf commenta \"Freelance\" → freelance"
+    },
+    {
+      "at": "2026-11-19T22:33:49.593Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @mehdi.idhem0"
+    },
+    {
+      "at": "2026-11-19T22:33:45.183Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @mehdi.idhem0 commenta \"Freelance\" → freelance"
+    },
+    {
+      "at": "2026-11-19T22:33:21.113Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @mohamedelkouche"
+    },
+    {
+      "at": "2026-11-19T22:33:16.498Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @mohamedelkouche commenta \"Freelance\" → freelance"
+    },
+    {
+      "at": "2026-11-19T22:06:41.247Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @rida.outaleb"
+    },
+    {
+      "at": "2026-11-19T22:06:35.144Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @rida.outaleb commenta \"freelance\" → freelance"
+    },
+    {
+      "at": "2026-11-19T21:57:17.483Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @elkattabiwiamee"
+    },
+    {
+      "at": "2026-11-19T21:57:13.590Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @elkattabiwiamee commenta \"Freelance\" → freelance"
+    },
+    {
+      "at": "2026-11-19T21:57:00.062Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @zakaria.aouam.3"
+    },
+    {
+      "at": "2026-11-19T21:56:56.216Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @zakaria.aouam.3 commenta \"Freelance\" → freelance"
+    },
+    {
+      "at": "2026-11-19T21:47:15.108Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @achr_af3094"
+    },
+    {
+      "at": "2026-11-19T21:47:09.962Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @achr_af3094 commenta \"Freelance\" → freelance"
+    },
+    {
+      "at": "2026-11-19T21:14:33.643Z",
+      "type": "link",
+      "text": "[@elmehdibouabbadi] Link tsifet l @_zakarrrrrrrria ✅"
+    },
+    {
+      "at": "2026-11-19T21:14:09.740Z",
+      "type": "gate",
+      "text": "[@elmehdibouabbadi] @_zakarrrrrrrria ba9i ma dayrch follow"
+    },
+    {
+      "at": "2026-11-19T20:54:55.936Z",
+      "type": "link",
+      "text": "[@elmehdibouabbadi] Link tsifet l @aymenaz_ ✅"
+    },
+    {
+      "at": "2026-11-19T20:54:43.590Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @aymenaz_"
+    },
+    {
+      "at": "2026-11-19T20:54:38.572Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @aymenaz_ commenta \"Freelance\" → freelance"
+    },
+    {
+      "at": "2026-11-19T20:52:23.107Z",
+      "type": "link",
+      "text": "[@elmehdibouabbadi] Link tsifet l @__adam_mk ✅"
+    },
+    {
+      "at": "2026-11-19T20:34:29.491Z",
+      "type": "link",
+      "text": "[@elmehdibouabbadi] Link tsifet l @yassin_ait_ouailal ✅"
+    },
+    {
+      "at": "2026-11-19T20:30:38.625Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @_zakarrrrrrrria"
+    },
+    {
+      "at": "2026-11-19T20:30:34.436Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @_zakarrrrrrrria commenta \"Freelance\" → freelance"
+    },
+    {
+      "at": "2026-11-19T20:24:02.093Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @yassin_ait_ouailal"
+    },
+    {
+      "at": "2026-11-19T20:23:56.763Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @yassin_ait_ouailal commenta \"Freelance\" → freelance"
+    },
+    {
+      "at": "2026-11-19T20:14:14.729Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @__adam_mk"
+    },
+    {
+      "at": "2026-11-19T20:14:09.366Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @__adam_mk commenta \"Freelance\" → freelance"
+    },
+    {
+      "at": "2026-11-19T20:11:09.056Z",
+      "type": "link",
+      "text": "[@elmehdibouabbadi] Link tsifet l @jawadelachhab_ ✅"
+    },
+    {
+      "at": "2026-11-19T20:10:55.918Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @jawadelachhab_"
+    },
+    {
+      "at": "2026-11-19T20:10:51.037Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @jawadelachhab_ commenta \"Freelance\" → freelance"
+    },
+    {
+      "at": "2026-11-19T20:00:02.509Z",
+      "type": "error",
+      "text": "(#10) This message is sent outside of allowed window."
+    },
+    {
+      "at": "2026-11-19T20:00:01.535Z",
+      "type": "warn",
+      "text": "@elmehdibouabbadi: button template refused ((#10) This message is sent outside of allowed window.) — sending fallback"
+    },
+    {
+      "at": "2026-11-19T20:00:00.467Z",
+      "type": "error",
+      "text": "[@elmehdibouabbadi] Ma qdrtch nchof follow status ((#230) User consent is required to access user profile) — sifet l-link"
+    },
+    {
+      "at": "2026-11-19T19:36:14.613Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @khettari_zakaria"
+    },
+    {
+      "at": "2026-11-19T19:36:10.307Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @khettari_zakaria commenta \"Freelance\" → freelance"
+    },
+    {
+      "at": "2026-11-19T19:29:38.268Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @01m.amine_"
+    },
+    {
+      "at": "2026-11-19T19:29:34.031Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @01m.amine_ commenta \"Freelance\" → freelance"
+    },
+    {
+      "at": "2026-11-19T19:20:19.738Z",
+      "type": "link",
+      "text": "[@elmehdibouabbadi] Link tsifet l @arther_099 ✅"
+    },
+    {
+      "at": "2026-11-19T19:20:07.134Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @arther_099"
+    },
+    {
+      "at": "2026-11-19T19:20:01.546Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @arther_099 commenta \"Freelance\" → freelance"
+    },
+    {
+      "at": "2026-11-19T19:18:41.389Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @abiad_amine"
+    },
+    {
+      "at": "2026-11-19T19:18:34.384Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @abiad_amine commenta \"Freelance\" → freelance"
+    },
+    {
+      "at": "2026-11-19T19:13:45.099Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @younesselhakimy"
+    },
+    {
+      "at": "2026-11-19T19:13:39.599Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @younesselhakimy commenta \"Freelance\" → freelance"
+    },
+    {
+      "at": "2026-11-19T17:59:28.067Z",
+      "type": "link",
+      "text": "[@elmehdibouabbadi] Link tsifet l @abdosamename04 ✅"
+    },
+    {
+      "at": "2026-11-19T17:59:07.644Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @abdosamename04"
+    },
+    {
+      "at": "2026-11-19T17:59:04.031Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @abdosamename04 commenta \"Freelance\" → freelance"
+    },
+    {
+      "at": "2026-11-19T17:49:50.115Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @elkouhnissrin"
+    },
+    {
+      "at": "2026-11-19T17:49:46.361Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @elkouhnissrin commenta \"Projet\" → Project Planning Template"
+    },
+    {
+      "at": "2026-11-19T17:20:59.521Z",
+      "type": "gate",
+      "text": "[@elmehdibouabbadi] @youness__3.14 ba9i ma dayrch follow"
+    },
+    {
+      "at": "2026-11-19T16:29:19.920Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @abdrahmangarara"
+    },
+    {
+      "at": "2026-11-19T16:29:14.148Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @abdrahmangarara commenta \"GitHub\" → Github"
+    },
+    {
+      "at": "2026-11-19T16:07:11.698Z",
+      "type": "error",
+      "text": "(#10) This message is sent outside of allowed window."
+    },
+    {
+      "at": "2026-11-19T16:07:10.840Z",
+      "type": "warn",
+      "text": "@velocentra.ma: button template refused ((#10) This message is sent outside of allowed window.) — sending fallback"
+    },
+    {
+      "at": "2026-11-19T14:43:56.863Z",
+      "type": "error",
+      "text": "(#10) This message is sent outside of allowed window."
+    },
+    {
+      "at": "2026-11-19T14:43:55.635Z",
+      "type": "warn",
+      "text": "@elmehdibouabbadi: button template refused ((#10) This message is sent outside of allowed window.) — sending fallback"
+    },
+    {
+      "at": "2026-11-19T14:43:54.769Z",
+      "type": "error",
+      "text": "[@elmehdibouabbadi] Ma qdrtch nchof follow status ((#230) User consent is required to access user profile) — sifet l-link"
+    },
+    {
+      "at": "2026-11-19T13:51:37.976Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @aze2dine_tarhabi_"
+    },
+    {
+      "at": "2026-11-19T13:51:32.698Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @aze2dine_tarhabi_ commenta \"Pfe\" → PFE"
+    },
+    {
+      "at": "2026-11-19T01:44:25.335Z",
+      "type": "link",
+      "text": "[@elmehdibouabbadi] Link tsifet l @_hamza_merbah_ ✅"
+    },
+    {
+      "at": "2026-11-19T01:43:18.265Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @_hamza_merbah_"
+    },
+    {
+      "at": "2026-11-19T01:43:14.226Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @_hamza_merbah_ commenta \"Projet\" → Project Planning Template"
+    },
+    {
+      "at": "2026-11-18T22:52:17.253Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @elaomari_taha"
+    },
+    {
+      "at": "2026-11-18T22:52:12.284Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @elaomari_taha commenta \"Projet\" → Project Planning Template"
+    },
+    {
+      "at": "2026-11-18T22:26:26.000Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @youssef.los"
+    },
+    {
+      "at": "2026-11-18T22:26:21.593Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @youssef.los commenta \"Project\" → Project Planning Template"
+    },
+    {
+      "at": "2026-11-18T22:22:48.881Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @rachidachdri"
+    },
+    {
+      "at": "2026-11-18T22:22:45.990Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @rachidachdri commenta \"Projet\" → Project Planning Template"
+    },
+    {
+      "at": "2026-11-18T22:22:08.492Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @rachidachdri"
+    },
+    {
+      "at": "2026-11-18T22:22:02.818Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @rachidachdri commenta \"Projet\" → Project Planning Template"
+    },
+    {
+      "at": "2026-11-18T21:41:04.854Z",
+      "type": "link",
+      "text": "[@elmehdibouabbadi] Link tsifet l @m10_algo ✅"
+    },
+    {
+      "at": "2026-11-18T21:40:44.824Z",
+      "type": "gate",
+      "text": "[@elmehdibouabbadi] @m10_algo ba9i ma dayrch follow (re-check)"
+    },
+    {
+      "at": "2026-11-18T21:14:24.802Z",
+      "type": "gate",
+      "text": "[@elmehdibouabbadi] @m10_algo ba9i ma dayrch follow (re-check)"
+    },
+    {
+      "at": "2026-11-18T20:14:31.144Z",
+      "type": "gate",
+      "text": "[@elmehdibouabbadi] @m10_algo ba9i ma dayrch follow (re-check)"
+    },
+    {
+      "at": "2026-11-18T20:13:59.343Z",
+      "type": "gate",
+      "text": "[@elmehdibouabbadi] @m10_algo ba9i ma dayrch follow"
+    },
+    {
+      "at": "2026-11-18T20:03:35.065Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @minute_it"
+    },
+    {
+      "at": "2026-11-18T20:03:29.290Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @minute_it commenta \"Projet\" → Project Planning Template"
+    },
+    {
+      "at": "2026-11-18T19:24:41.200Z",
+      "type": "link",
+      "text": "[@elmehdibouabbadi] Link tsifet l @knhaytham_ ✅"
+    },
+    {
+      "at": "2026-11-18T19:24:28.109Z",
+      "type": "gate",
+      "text": "[@elmehdibouabbadi] @knhaytham_ ba9i ma dayrch follow"
+    },
+    {
+      "at": "2026-11-18T19:23:44.004Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @knhaytham_"
+    },
+    {
+      "at": "2026-11-18T19:23:39.110Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @knhaytham_ commenta \"Projet\" → Project Planning Template"
+    },
+    {
+      "at": "2026-11-18T19:14:48.597Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @khaled_mnejja_11"
+    },
+    {
+      "at": "2026-11-18T19:14:44.560Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @khaled_mnejja_11 commenta \"Pfe\" → PFE"
+    },
+    {
+      "at": "2026-11-18T19:05:39.659Z",
+      "type": "link",
+      "text": "[@elmehdibouabbadi] Link tsifet l @moredaedd ✅"
+    },
+    {
+      "at": "2026-11-18T19:03:14.613Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @moredaedd"
+    },
+    {
+      "at": "2026-11-18T19:03:10.544Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @moredaedd commenta \"Projet\" → Project Planning Template"
+    },
+    {
+      "at": "2026-11-18T18:47:19.991Z",
+      "type": "link",
+      "text": "[@elmehdibouabbadi] Link tsifet l @sayf_jm ✅"
+    },
+    {
+      "at": "2026-11-18T18:47:03.941Z",
+      "type": "gate",
+      "text": "[@elmehdibouabbadi] @sayf_jm ba9i ma dayrch follow"
+    },
+    {
+      "at": "2026-11-18T18:45:55.793Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @sayf_jm"
+    },
+    {
+      "at": "2026-11-18T18:45:50.072Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @sayf_jm commenta \"projet\" → Project Planning Template"
+    },
+    {
+      "at": "2026-11-18T18:42:46.202Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @yassine.077"
+    },
+    {
+      "at": "2026-11-18T18:42:40.675Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @yassine.077 commenta \"Projet\" → Project Planning Template"
+    },
+    {
+      "at": "2026-11-18T18:01:13.124Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @ouissal_essayeh"
+    },
+    {
+      "at": "2026-11-18T18:00:58.114Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @ouissal_essayeh commenta \"Projet\" → Project Planning Template"
+    },
+    {
+      "at": "2026-11-18T18:00:01.636Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @mery_em__80"
+    },
+    {
+      "at": "2026-11-18T17:59:57.158Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @mery_em__80 commenta \"Projet\" → Project Planning Template"
+    },
+    {
+      "at": "2026-11-18T17:58:57.343Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @h2yt2m"
+    },
+    {
+      "at": "2026-11-18T17:58:53.305Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @h2yt2m commenta \"Project\" → Project Planning Template"
+    },
+    {
+      "at": "2026-11-18T17:56:53.924Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @idhamou55"
+    },
+    {
+      "at": "2026-11-18T17:56:50.267Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @idhamou55 commenta \"Projet\" → Project Planning Template"
+    },
+    {
+      "at": "2026-11-18T17:40:12.333Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @s__ilyass"
+    },
+    {
+      "at": "2026-11-18T17:40:06.225Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @s__ilyass commenta \"Projet\" → Project Planning Template"
+    },
+    {
+      "at": "2026-11-18T17:32:27.112Z",
+      "type": "link",
+      "text": "[@elmehdibouabbadi] Link tsifet l @issam._.li_ ✅"
+    },
+    {
+      "at": "2026-11-18T17:32:14.132Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @issam._.li_"
+    },
+    {
+      "at": "2026-11-18T17:32:08.936Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @issam._.li_ commenta \"Project\" → Project Planning Template"
+    },
+    {
+      "at": "2026-11-18T17:31:10.064Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @youness__3.14"
+    },
+    {
+      "at": "2026-11-18T17:31:05.502Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @youness__3.14 commenta \"Project\" → Project Planning Template"
+    },
+    {
+      "at": "2026-11-18T17:13:12.091Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @hichamkhane"
+    },
+    {
+      "at": "2026-11-18T17:13:06.317Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @hichamkhane commenta \"Project\" → Project Planning Template"
+    },
+    {
+      "at": "2026-11-18T17:08:30.113Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @othmane_elas"
+    },
+    {
+      "at": "2026-11-18T17:08:25.043Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @othmane_elas commenta \"project\" → Project Planning Template"
+    },
+    {
+      "at": "2026-11-18T16:31:59.334Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @nesli_chorouq_han"
+    },
+    {
+      "at": "2026-11-18T16:31:54.034Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @nesli_chorouq_han commenta \"GitHub\" → Github"
+    },
+    {
+      "at": "2026-11-18T16:09:06.656Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @hamoudadev"
+    },
+    {
+      "at": "2026-11-18T16:09:03.721Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @hamoudadev commenta \"Projet 🔥\" → Project Planning Template"
+    },
+    {
+      "at": "2026-11-18T15:24:01.954Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @m10_algo"
+    },
+    {
+      "at": "2026-11-18T15:23:52.732Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @m10_algo commenta \"Pfe\" → Automation jdida"
+    },
+    {
+      "at": "2026-11-18T14:12:23.861Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @aya_4_0"
+    },
+    {
+      "at": "2026-11-18T14:12:17.871Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @aya_4_0 commenta \"Pfe\" → Automation jdida"
+    },
+    {
+      "at": "2026-11-18T14:03:59.732Z",
+      "type": "link",
+      "text": "[@elmehdibouabbadi] Link tsifet l @h1anaaan ✅"
+    },
+    {
+      "at": "2026-11-18T13:30:32.559Z",
+      "type": "link",
+      "text": "[@elmehdibouabbadi] Link tsifet l @asmae.ou5 ✅"
+    },
+    {
+      "at": "2026-11-18T01:52:48.216Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @houssam___bou"
+    },
+    {
+      "at": "2026-11-18T01:52:43.808Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @houssam___bou commenta \"Github\" → Github"
+    },
+    {
+      "at": "2026-11-18T01:46:26.468Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @jibor_oussama"
+    },
+    {
+      "at": "2026-11-18T01:46:23.054Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @jibor_oussama commenta \"Github\" → Github"
+    },
+    {
+      "at": "2026-11-18T00:00:18.698Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @asmae.ou5"
+    },
+    {
+      "at": "2026-11-18T00:00:14.244Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @asmae.ou5 commenta \"❤️\" → Github"
+    },
+    {
+      "at": "2026-11-17T23:24:26.767Z",
+      "type": "link",
+      "text": "[@elmehdibouabbadi] Link tsifet l @eljahidi_a ✅"
+    },
+    {
+      "at": "2026-11-17T23:14:32.062Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @eljahidi_a"
+    },
+    {
+      "at": "2026-11-17T23:14:26.963Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @eljahidi_a commenta \"🙌🙌\" → Github"
+    },
+    {
+      "at": "2026-11-17T22:34:24.986Z",
+      "type": "link",
+      "text": "[@elmehdibouabbadi] Link tsifet l @yassine.5x ✅"
+    },
+    {
+      "at": "2026-11-17T22:34:06.134Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @yassine.5x"
+    },
+    {
+      "at": "2026-11-17T22:34:01.854Z",
+      "type": "comment",
+      "text": "[@elmehdibouabbadi] @yassine.5x commenta \"Pfe\" → Automation jdida"
+    },
+    {
+      "at": "2026-11-17T22:28:34.141Z",
+      "type": "link",
+      "text": "[@elmehdibouabbadi] Link tsifet l @vei789 ✅"
+    },
+    {
+      "at": "2026-11-17T22:28:06.282Z",
+      "type": "dm",
+      "text": "[@elmehdibouabbadi] DM tsifet l @vei789"
+    }
+  ],
+  "appSecret": "0dbe381173770a48f38453f1ac5ba792"
+}

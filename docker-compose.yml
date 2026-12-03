@@ -1,0 +1,16 @@
+name: instaauto
+
+services:
+  app:
+    build: .
+    container_name: instaauto
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      DATA_DIR: /app/data
+      PORT: 3000
+    # Only reachable from the VPS itself; nginx proxies the public domain to it.
+    ports:
+      - "127.0.0.1:${HOST_PORT:-3110}:3000"
+    volumes:
+      - ./data:/app/data

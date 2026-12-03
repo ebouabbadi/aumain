@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>InstaAuto</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="logo">◎</span> InstaAuto</div>
+  <div class="account"><span id="account">…</span> <a href="/logout" class="btn small ghost">Logout</a></div>
+</header>
+
+<main>
+  <div id="banner"></div>
+
+  <section class="stats">
+    <div class="stat"><span id="s-comments">0</span><label>Comments</label></div>
+    <div class="stat"><span id="s-dms">0</span><label>DMs tsiftou</label></div>
+    <div class="stat"><span id="s-gate">0</span><label>Ma dayrinch follow</label></div>
+    <div class="stat accent"><span id="s-links">0</span><label>Links tsiftou</label></div>
+  </section>
+
+  <section>
+    <details class="connect" id="connect">
+      <summary><h2>Connexion Meta</h2> <span id="connect-status"></span></summary>
+      <div class="connect-body">
+        <div class="copy-row"><label>Callback URL</label><code id="webhook-url"></code><button type="button" class="btn small" data-copy="webhook-url">Copier</button></div>
+        <div class="copy-row"><label>Verify token</label><code id="verify-token"></code><button type="button" class="btn small" data-copy="verify-token">Copier</button></div>
+        <div>
+          <div class="sub-title">Comptes Instagram</div>
+          <div id="accounts-list" class="accounts-list"></div>
+        </div>
+        <form id="account-form" class="settings-form">
+          <label>Zid compte Instagram wla Page Facebook — access token <small>(Meta → Generate token, l kol compte / Page)</small><input name="token" type="password" autocomplete="off" placeholder="Colle l-token hna" /></label>
+          <button class="btn primary" type="submit">Zid compte</button>
+        </form>
+        <form id="settings-form" class="settings-form">
+          <label>App secret <small>(App settings → Basic → App secret)</small><input name="appSecret" type="password" autocomplete="off" placeholder="Colle l-app secret hna" /></label>
+          <button class="btn" type="submit">Enregistrer secret</button>
+        </form>
+      </div>
+    </details>
+  </section>
+
+  <section>
+    <div class="section-head">
+      <h2>Automations</h2>
+      <button class="btn primary" id="new-rule">+ Automation jdida</button>
+    </div>
+    <div id="rules" class="rules"></div>
+  </section>
+
+  <section>
+    <div class="section-head"><h2>Activity</h2></div>
+    <ul id="log" class="log"></ul>
+  </section>
+</main>
+
+<!-- Rule editor -->
+<dialog id="editor">
+  <form id="rule-form" method="dialog">
+    <div class="editor-grid">
+      <div class="fields">
+        <h3 id="editor-title">Automation</h3>
+
+        <label>Smiya<input name="name" required /></label>
+
+        <fieldset>
+          <legend>1. Trigger — fach yt9la3</legend>
+          <label>Compte Instagram<select name="accountId" id="account-select"></select></label>
+          <div class="post-pick">
+            <img id="post-thumb" alt="" />
+            <div>
+              <div id="post-label">Kol l-posts</div>
+              <div class="row">
+                <button type="button" class="btn small" id="pick-post">Khtar post</button>
+                <button type="button" class="btn small ghost" id="all-posts">Kol l-posts</button>
+              </div>
+            </div>
+          </div>
+          <label>Keywords <small>(mfr9in b virgule — khawi = ay comment)</small>
+            <input name="keywords" placeholder="link, info, bghit" />
+          </label>
+          <label class="check"><input type="checkbox" name="dmTrigger" /> Hta ila kteb l-keyword f DM</label>
+          <label>Réponses publiques 3la l-comment <small>(wa7da f kol ster — kaykhtar wa7da random, khawi = la)</small>
+            <textarea name="publicReplies" rows="3"></textarea>
+          </label>
+        </fieldset>
+
+        <fieldset>
+          <legend>2. Awel DM</legend>
+          <label>Message <small>({username} = smiya dyalo)</small>
+            <textarea name="openingMessage" rows="3"></textarea>
+          </label>
+          <label>Button <small>(max 20)</small><input name="buttonText" maxlength="20" /></label>
+        </fieldset>
+
+        <fieldset>
+          <legend>3. Follow gate</legend>
+          <label class="check"><input type="checkbox" name="requireFollow" /> Khasso ykon dayr follow bach ywslo l-link</label>
+          <div id="gate-fields">
+            <label>Message ila ma dayrch follow
+              <textarea name="notFollowingMessage" rows="3"></textarea>
+            </label>
+            <label>Button "drt follow" <small>(max 20)</small><input name="followedButtonText" maxlength="20" /></label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>4. L-link</legend>
+          <label>Message<textarea name="linkMessage" rows="2"></textarea></label>
+          <label>URL<input name="linkUrl" type="url" required placeholder="https://" /></label>
+          <label>Button <small>(max 20)</small><input name="linkButtonText" maxlength="20" /></label>
+        </fieldset>
+
+        <label class="check"><input type="checkbox" name="enabled" /> Mkhdouma (active)</label>
+      </div>
+
+      <aside class="preview">
+        <div class="phone">
+          <div class="phone-head">Preview</div>
+          <div id="chat" class="chat"></div>
+        </div>
+      </aside>
+    </div>
+
+    <div class="editor-actions">
+      <button type="button" class="btn ghost" id="cancel">Annuler</button>
+      <button type="submit" class="btn primary">Enregistrer</button>
+    </div>
+  </form>
+</dialog>
+
+<!-- Post picker -->
+<dialog id="picker">
+  <div class="picker-head">
+    <h3>Khtar post</h3>
+    <button class="btn small ghost" id="close-picker">✕</button>
+  </div>
+  <div id="media" class="media-grid"></div>
+</dialog>
+
+<script src="app.js"></script>
+</body>
+</html>

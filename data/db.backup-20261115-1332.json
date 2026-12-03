@@ -1,0 +1,570 @@
+{
+  "account": {
+    "user_id": "17841431035319063",
+    "id": "17841431035319063",
+    "username": "elmehdibouabbadi",
+    "name": "El Mehdi Bouabbadi | Tech & AI",
+    "mode": "facebook"
+  },
+  "token": "EABDIxRvZBwh0BSZByTML60xbhnSxUYImcpaMkVycW1pqZA3OTzwPP2RNnp6r9kgZCiT4Njx7iREpDdwTqWG9o4Jb6ZCQylcWp1C5SAd7nR3hl8LNN7KwjYjAAbEyiWAMHXiPsiebl0oKaq3QFWzcxnzZCjsQ8WIEIP52T4L6HpcAnZBFRHZCbMTAuTvIxkxw5Q3ZBtZAEBuFuczYH1hZBtPzBmGwhNMut7KH7xgNnZCsgqZAsYGgRK1ZBHagZDZD",
+  "tokenRefreshedAt": "2026-11-15T03:30:17.544Z",
+  "rules": [
+    {
+      "id": "059b84c1",
+      "name": "Automation jdida",
+      "enabled": true,
+      "mediaId": "18139350586637380",
+      "mediaThumb": "https://scontent-bru2-1.cdninstagram.com/v/t51.82787-15/902764538_18118400396034511_8840602564661133983_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=HkgWlTVti9oQ7kNvwHeDRmR&_nc_oc=AdrJAM9L8k4Q2-ACf7vZzWRgPPvW0aiD73RpeEzfqvjFockWm2oP_RIJY53-9RTe76k&_nc_zt=23&_nc_ht=scontent-bru2-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=0J7pAB0_mC3Cn3V9VhVQIQ&_nc_tpa=Q5bMBQL5zcX6OIkeONB6jBUlp83HEVcByv_ETAIDpytL8Es9WR6KOViPSD_1CNMACb-BuZIZNfat0qYPgA&_nc_ct=RQosPBUKFQwAAAA&oh=00_AQSaZFf1zlOmGBNYDx45qET0Ms5nmG8ZTEdV1ik5b2YEgw&oe=6AFEF97F",
+      "mediaCaption": "Vous cherchez encore une idée pour votre projet de PFE ?\n\nVous êtes étudiant en",
+      "keywords": [
+        "pfe",
+        "Pfe",
+        "PFE"
+      ],
+      "dmTrigger": true,
+      "publicReplies": [
+        "Sift lik f DM 📩",
+        "Checki l-messages dyalk 🔥",
+        "Tsifet lik! 👀"
+      ],
+      "openingMessage": "Salam {username} 👋 Chokran 3la l-comment! Hahowa l-link dyalk 👇",
+      "buttonText": "Sift lia l-link",
+      "requireFollow": false,
+      "notFollowingMessage": "Ba9i ma dayrch follow 😅 Dir follow l-compte, 3ad click 3la l-button lte7t bach iwslk l-link 👇",
+      "followedButtonText": "Drt follow ✅",
+      "linkMessage": "Hahowa l-link dyalk 🎉 Chokran 3la l-follow!",
+      "linkUrl": "https://drive.google.com/file/d/1-y9UCPmyakyYMrXEDPr9aEpT3ZCo8FZy/view?usp=sharing",
+      "linkButtonText": "7el l-link",
+      "createdAt": "2026-11-15T00:22:28.540Z"
+    }
+  ],
+  "processedComments": [
+    "18134497015744011",
+    "18105548471037218",
+    "17970720432198500",
+    "18098713094141947",
+    "18113584952231522",
+    "17874179055647668",
+    "18132659036497905",
+    "18189742627371233",
+    "18140930986711056",
+    "17946731475361481",
+    "17954779641319430",
+    "18131418796863873",
+    "18144315370724001",
+    "18202466635386514",
+    "17985006384133029",
+    "18119933711090128",
+    "18143271679616150",
+    "18110280491209138",
+    "18075905294777256",
+    "18344774332285356",
+    "18082087553384215",
+    "18126615460926878",
+    "17933981373165075",
+    "18140552146642090",
+    "18176033569461469",
+    "17907689631355086",
+    "17977859628189283",
+    "18128950045967092",
+    "18497598409129400",
+    "18101810456435274",
+    "18126724051701785",
+    "18134363839828302",
+    "18354958834264707",
+    "18133050571865795",
+    "17993231796063884",
+    "18117295547142332",
+    "18202169770389027",
+    "17969630676217673",
+    "18135058814505328",
+    "18083628869438331",
+    "18132950731702351",
+    "17998343354843490",
+    "17943796248384478"
+  ],
+  "stats": {
+    "comments": 38,
+    "dmsOpened": 38,
+    "notFollowing": 0,
+    "linksSent": 0
+  },
+  "log": [
+    {
+      "at": "2026-11-15T13:28:02.579Z",
+      "type": "dm",
+      "text": "DM tsifet l @leilaelnahal"
+    },
+    {
+      "at": "2026-11-15T13:27:56.143Z",
+      "type": "comment",
+      "text": "@leilaelnahal commenta \"PFE\" → Automation jdida"
+    },
+    {
+      "at": "2026-11-15T13:24:02.743Z",
+      "type": "dm",
+      "text": "DM tsifet l @khadeeeja__id"
+    },
+    {
+      "at": "2026-11-15T13:23:56.360Z",
+      "type": "comment",
+      "text": "@khadeeeja__id commenta \"Pfe\" → Automation jdida"
+    },
+    {
+      "at": "2026-11-15T13:02:05.079Z",
+      "type": "dm",
+      "text": "DM tsifet l @elkouhnissrin"
+    },
+    {
+      "at": "2026-11-15T13:01:58.530Z",
+      "type": "comment",
+      "text": "@elkouhnissrin commenta \"Pfe\" → Automation jdida"
+    },
+    {
+      "at": "2026-11-15T12:45:28.035Z",
+      "type": "dm",
+      "text": "DM tsifet l @mountacir.al"
+    },
+    {
+      "at": "2026-11-15T12:45:21.355Z",
+      "type": "comment",
+      "text": "@mountacir.al commenta \"Pfe\" → Automation jdida"
+    },
+    {
+      "at": "2026-11-15T12:41:40.332Z",
+      "type": "dm",
+      "text": "DM tsifet l @sbr_eva.99"
+    },
+    {
+      "at": "2026-11-15T12:41:34.094Z",
+      "type": "comment",
+      "text": "@sbr_eva.99 commenta \"Pfe\" → Automation jdida"
+    },
+    {
+      "at": "2026-11-15T12:29:27.321Z",
+      "type": "dm",
+      "text": "DM tsifet l @bilal__g10"
+    },
+    {
+      "at": "2026-11-15T12:29:22.545Z",
+      "type": "comment",
+      "text": "@bilal__g10 commenta \"Pfe\" → Automation jdida"
+    },
+    {
+      "at": "2026-11-15T12:16:49.081Z",
+      "type": "dm",
+      "text": "DM tsifet l @asmvv.ae"
+    },
+    {
+      "at": "2026-11-15T12:16:42.568Z",
+      "type": "comment",
+      "text": "@asmvv.ae commenta \"Pfe\" → Automation jdida"
+    },
+    {
+      "at": "2026-11-15T11:38:56.556Z",
+      "type": "dm",
+      "text": "DM tsifet l @nacer777_"
+    },
+    {
+      "at": "2026-11-15T11:38:50.495Z",
+      "type": "comment",
+      "text": "@nacer777_ commenta \"Pfe\" → Automation jdida"
+    },
+    {
+      "at": "2026-11-15T11:18:14.411Z",
+      "type": "dm",
+      "text": "DM tsifet l @sosita5518"
+    },
+    {
+      "at": "2026-11-15T11:18:09.648Z",
+      "type": "comment",
+      "text": "@sosita5518 commenta \"Pfe\" → Automation jdida"
+    },
+    {
+      "at": "2026-11-15T10:47:57.862Z",
+      "type": "dm",
+      "text": "DM tsifet l @iiiaaaaam_"
+    },
+    {
+      "at": "2026-11-15T10:47:53.166Z",
+      "type": "comment",
+      "text": "@iiiaaaaam_ commenta \"Pfe\" → Automation jdida"
+    },
+    {
+      "at": "2026-11-15T10:43:27.101Z",
+      "type": "dm",
+      "text": "DM tsifet l @amiraa.blb"
+    },
+    {
+      "at": "2026-11-15T10:43:22.164Z",
+      "type": "comment",
+      "text": "@amiraa.blb commenta \"Pfe\" → Automation jdida"
+    },
+    {
+      "at": "2026-11-15T10:28:57.145Z",
+      "type": "dm",
+      "text": "DM tsifet l @aish.azou"
+    },
+    {
+      "at": "2026-11-15T10:28:51.217Z",
+      "type": "dm",
+      "text": "DM tsifet l @miss_houuda1"
+    },
+    {
+      "at": "2026-11-15T10:28:49.968Z",
+      "type": "comment",
+      "text": "@aish.azou commenta \"Pfe\" → Automation jdida"
+    },
+    {
+      "at": "2026-11-15T10:28:45.268Z",
+      "type": "comment",
+      "text": "@miss_houuda1 commenta \"Pfe\" → Automation jdida"
+    },
+    {
+      "at": "2026-11-15T10:28:18.346Z",
+      "type": "dm",
+      "text": "DM tsifet l @mouad.afournou"
+    },
+    {
+      "at": "2026-11-15T10:28:16.135Z",
+      "type": "comment",
+      "text": "@mouad.afournou commenta \"Pfe\" → Automation jdida"
+    },
+    {
+      "at": "2026-11-15T10:26:55.444Z",
+      "type": "dm",
+      "text": "DM tsifet l @mouad.afournou"
+    },
+    {
+      "at": "2026-11-15T10:26:52.638Z",
+      "type": "comment",
+      "text": "@mouad.afournou commenta \"Pfe\" → Automation jdida"
+    },
+    {
+      "at": "2026-11-15T10:24:33.781Z",
+      "type": "dm",
+      "text": "DM tsifet l @mouad.afournou"
+    },
+    {
+      "at": "2026-11-15T10:24:28.907Z",
+      "type": "comment",
+      "text": "@mouad.afournou commenta \"Pfe\" → Automation jdida"
+    },
+    {
+      "at": "2026-11-15T09:59:12.482Z",
+      "type": "dm",
+      "text": "DM tsifet l @imad_elidrissi_23"
+    },
+    {
+      "at": "2026-11-15T09:59:07.901Z",
+      "type": "comment",
+      "text": "@imad_elidrissi_23 commenta \"Pfe\" → Automation jdida"
+    },
+    {
+      "at": "2026-11-15T09:57:20.852Z",
+      "type": "dm",
+      "text": "DM tsifet l @comp.utersc"
+    },
+    {
+      "at": "2026-11-15T09:57:15.261Z",
+      "type": "comment",
+      "text": "@comp.utersc commenta \"Pfe\" → Automation jdida"
+    },
+    {
+      "at": "2026-11-15T09:40:19.337Z",
+      "type": "dm",
+      "text": "DM tsifet l @ikram__ma__"
+    },
+    {
+      "at": "2026-11-15T09:40:13.462Z",
+      "type": "comment",
+      "text": "@ikram__ma__ commenta \"Pfe\" → Automation jdida"
+    },
+    {
+      "at": "2026-11-15T09:25:13.991Z",
+      "type": "dm",
+      "text": "DM tsifet l @softtechgirl"
+    },
+    {
+      "at": "2026-11-15T09:25:09.493Z",
+      "type": "comment",
+      "text": "@softtechgirl commenta \"Pfe\" → Automation jdida"
+    },
+    {
+      "at": "2026-11-15T09:17:16.337Z",
+      "type": "dm",
+      "text": "DM tsifet l @soufian____eddahri"
+    },
+    {
+      "at": "2026-11-15T09:17:14.370Z",
+      "type": "comment",
+      "text": "@soufian____eddahri commenta \"PFE\" → Automation jdida"
+    },
+    {
+      "at": "2026-11-15T09:16:38.008Z",
+      "type": "dm",
+      "text": "DM tsifet l @soufian____eddahri"
+    },
+    {
+      "at": "2026-11-15T09:16:32.765Z",
+      "type": "comment",
+      "text": "@soufian____eddahri commenta \"PFE\" → Automation jdida"
+    },
+    {
+      "at": "2026-11-15T09:12:09.249Z",
+      "type": "dm",
+      "text": "DM tsifet l @douaedouae5105"
+    },
+    {
+      "at": "2026-11-15T09:12:03.624Z",
+      "type": "comment",
+      "text": "@douaedouae5105 commenta \"Pfe\" → Automation jdida"
+    },
+    {
+      "at": "2026-11-15T09:10:12.016Z",
+      "type": "dm",
+      "text": "DM tsifet l @maryam1157maryam"
+    },
+    {
+      "at": "2026-11-15T09:10:06.195Z",
+      "type": "comment",
+      "text": "@maryam1157maryam commenta \"Pfe\" → Automation jdida"
+    },
+    {
+      "at": "2026-11-15T08:50:04.086Z",
+      "type": "dm",
+      "text": "DM tsifet l @llllllllllllllllllll.45"
+    },
+    {
+      "at": "2026-11-15T08:49:58.940Z",
+      "type": "comment",
+      "text": "@llllllllllllllllllll.45 commenta \"Pfe\" → Automation jdida"
+    },
+    {
+      "at": "2026-11-15T08:48:17.732Z",
+      "type": "dm",
+      "text": "DM tsifet l @kawtarrlak8"
+    },
+    {
+      "at": "2026-11-15T08:48:11.035Z",
+      "type": "comment",
+      "text": "@kawtarrlak8 commenta \"Pfe\" → Automation jdida"
+    },
+    {
+      "at": "2026-11-15T08:17:15.466Z",
+      "type": "dm",
+      "text": "DM tsifet l @ichrak9635"
+    },
+    {
+      "at": "2026-11-15T08:17:08.022Z",
+      "type": "comment",
+      "text": "@ichrak9635 commenta \"Pfe\" → Automation jdida"
+    },
+    {
+      "at": "2026-11-15T08:03:27.969Z",
+      "type": "dm",
+      "text": "DM tsifet l @wimablk"
+    },
+    {
+      "at": "2026-11-15T08:03:19.838Z",
+      "type": "comment",
+      "text": "@wimablk commenta \"Pfe\" → Automation jdida"
+    },
+    {
+      "at": "2026-11-15T07:52:11.900Z",
+      "type": "dm",
+      "text": "DM tsifet l @ayabens5370"
+    },
+    {
+      "at": "2026-11-15T07:52:06.788Z",
+      "type": "comment",
+      "text": "@ayabens5370 commenta \"Pfe\" → Automation jdida"
+    },
+    {
+      "at": "2026-11-15T07:35:09.922Z",
+      "type": "dm",
+      "text": "DM tsifet l @khadija_abritel"
+    },
+    {
+      "at": "2026-11-15T07:35:04.135Z",
+      "type": "comment",
+      "text": "@khadija_abritel commenta \"Pfe\" → Automation jdida"
+    },
+    {
+      "at": "2026-11-15T07:11:43.913Z",
+      "type": "dm",
+      "text": "DM tsifet l @abdo.chahoual"
+    },
+    {
+      "at": "2026-11-15T07:11:38.881Z",
+      "type": "comment",
+      "text": "@abdo.chahoual commenta \"Pfe\" → Automation jdida"
+    },
+    {
+      "at": "2026-11-15T07:01:06.755Z",
+      "type": "dm",
+      "text": "DM tsifet l @rachid_algouchi"
+    },
+    {
+      "at": "2026-11-15T07:00:55.548Z",
+      "type": "comment",
+      "text": "@rachid_algouchi commenta \"Pfe\" → Automation jdida"
+    },
+    {
+      "at": "2026-11-15T05:31:32.100Z",
+      "type": "dm",
+      "text": "DM tsifet l @e.sahouma"
+    },
+    {
+      "at": "2026-11-15T05:31:25.987Z",
+      "type": "comment",
+      "text": "@e.sahouma commenta \"Pfe\" → Automation jdida"
+    },
+    {
+      "at": "2026-11-15T04:38:54.873Z",
+      "type": "dm",
+      "text": "DM tsifet l @mehdiiii9001"
+    },
+    {
+      "at": "2026-11-15T04:38:50.716Z",
+      "type": "comment",
+      "text": "@mehdiiii9001 commenta \"Pfe\" → Automation jdida"
+    },
+    {
+      "at": "2026-11-15T04:33:38.946Z",
+      "type": "warn",
+      "text": "Ma kaynach Page mrbota b token — DMs/buttons ma ghaywslouch. Assign Page l System User f Meta."
+    },
+    {
+      "at": "2026-11-15T04:33:38.229Z",
+      "type": "info",
+      "text": "Connected b @elmehdibouabbadi"
+    },
+    {
+      "at": "2026-11-15T04:26:24.793Z",
+      "type": "dm",
+      "text": "DM tsifet l @idhemleidabbauob"
+    },
+    {
+      "at": "2026-11-15T04:26:21.951Z",
+      "type": "comment",
+      "text": "@idhemleidabbauob commenta \"testgate\" → Test follow gate"
+    },
+    {
+      "at": "2026-11-15T04:17:01.151Z",
+      "type": "dm",
+      "text": "DM tsifet l @idhemleidabbauob"
+    },
+    {
+      "at": "2026-11-15T04:16:58.472Z",
+      "type": "comment",
+      "text": "@idhemleidabbauob commenta \"Pfe\" → Automation jdida"
+    },
+    {
+      "at": "2026-11-15T04:04:08.662Z",
+      "type": "dm",
+      "text": "DM tsifet l @_sou_kaina03"
+    },
+    {
+      "at": "2026-11-15T04:04:02.427Z",
+      "type": "comment",
+      "text": "@_sou_kaina03 commenta \"Pfe\" → Automation jdida"
+    },
+    {
+      "at": "2026-11-15T03:43:05.171Z",
+      "type": "warn",
+      "text": "Ma kaynach Page mrbota b token — DMs/buttons ma ghaywslouch. Assign Page l System User f Meta."
+    },
+    {
+      "at": "2026-11-15T03:43:04.346Z",
+      "type": "info",
+      "text": "Connected b @elmehdibouabbadi"
+    },
+    {
+      "at": "2026-11-15T03:40:11.471Z",
+      "type": "info",
+      "text": "Webhook verified by Meta ✅"
+    },
+    {
+      "at": "2026-11-15T03:40:07.626Z",
+      "type": "info",
+      "text": "Connected b @elmehdibouabbadi"
+    },
+    {
+      "at": "2026-11-15T03:38:25.511Z",
+      "type": "info",
+      "text": "Connected b @elmehdibouabbadi"
+    },
+    {
+      "at": "2026-11-15T03:36:25.375Z",
+      "type": "dm",
+      "text": "DM tsifet l @idhemleidabbauob"
+    },
+    {
+      "at": "2026-11-15T03:36:21.146Z",
+      "type": "comment",
+      "text": "@idhemleidabbauob commenta \"Pfe\" → Automation jdida"
+    },
+    {
+      "at": "2026-11-15T03:35:31.164Z",
+      "type": "info",
+      "text": "Webhook verified by Meta ✅"
+    },
+    {
+      "at": "2026-11-15T03:30:19.475Z",
+      "type": "info",
+      "text": "Connected b @elmehdibouabbadi"
+    },
+    {
+      "at": "2026-11-15T03:30:03.242Z",
+      "type": "info",
+      "text": "Connected b @elmehdibouabbadi"
+    },
+    {
+      "at": "2026-11-15T03:28:44.985Z",
+      "type": "error",
+      "text": "Token ma khdamch: (#100) Tried accessing nonexisting field (profile_picture_url)"
+    },
+    {
+      "at": "2026-11-15T03:27:43.879Z",
+      "type": "error",
+      "text": "Token ma khdamch: Invalid OAuth access token - Cannot parse access token"
+    },
+    {
+      "at": "2026-11-15T03:27:05.562Z",
+      "type": "error",
+      "text": "Token ma khdamch: Invalid OAuth access token - Cannot parse access token"
+    },
+    {
+      "at": "2026-11-15T03:26:33.313Z",
+      "type": "error",
+      "text": "Token ma khdamch: Invalid OAuth access token - Cannot parse access token"
+    },
+    {
+      "at": "2026-11-15T03:26:28.954Z",
+      "type": "error",
+      "text": "Token ma khdamch: Invalid OAuth access token - Cannot parse access token"
+    },
+    {
+      "at": "2026-11-15T00:16:35.333Z",
+      "type": "warn",
+      "text": "IG_ACCESS_TOKEN khawi f .env — 3mmro bach yt connecta l-compte"
+    },
+    {
+      "at": "2026-11-15T00:14:26.390Z",
+      "type": "info",
+      "text": "Webhook verified by Meta ✅"
+    },
+    {
+      "at": "2026-11-15T00:14:23.215Z",
+      "type": "warn",
+      "text": "IG_ACCESS_TOKEN khawi f .env — 3mmro bach yt connecta l-compte"
+    },
+    {
+      "at": "2026-11-14T23:52:50.073Z",
+      "type": "warn",
+      "text": "IG_ACCESS_TOKEN khawi f .env — 3mmro bach yt connecta l-compte"
+    }
+  ],
+  "appSecret": "0dbe381173770a48f38453f1ac5ba792"
+}
